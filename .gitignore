@@ -1,0 +1,4 @@
+node_modules/
+*.log
+.DS_Store
+public/cem_candidate_*

@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cem Kalay — Founding Partner, Klaris Capital</title>
+<meta name="description" content="Cem Kalay. Founding Partner at Klaris Capital. Growth-stage investing in AI, deep tech, and frontier industries. Backed by a multi-generational family office." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --navy: #0a1f4a;
+    --navy-2: #061535;
+    --navy-3: #142a5c;
+    --gold: #c5a572;
+    --gold-2: #b08f5a;
+    --cream: #f7f4ed;
+    --paper: #faf8f2;
+    --ink: #181818;
+    --ink-2: #2c2c2c;
+    --line: rgba(10, 31, 74, 0.12);
+    --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  ::selection { background: var(--gold); color: #fff; }
+
+  /* === TOP NAV === */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(250, 248, 242, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+    padding: 16px 32px;
+  }
+  .nav-inner {
+    max-width: 1180px; margin: 0 auto;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .nav-logo {
+    font-family: var(--serif);
+    font-size: 22px; font-weight: 600; letter-spacing: 0.5px;
+    color: var(--navy);
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 32px; }
+  .nav-links a {
+    color: var(--ink-2); text-decoration: none;
+    font-size: 13px; letter-spacing: 0.5px; text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  @media (max-width: 760px) {
+    .nav { padding: 12px 18px; }
+    .nav-links { gap: 18px; }
+    .nav-links a { font-size: 11px; }
+  }
+  @media (max-width: 520px) {
+    .nav-links a:not(.cta) { display: none; }
+  }
+
+  /* === HERO === */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 50%, var(--navy-3) 100%);
+    color: #fff;
+    padding: 140px 32px 90px;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background:
+      radial-gradient(800px circle at 20% 20%, rgba(197, 165, 114, 0.13), transparent 50%),
+      radial-gradient(600px circle at 80% 80%, rgba(197, 165, 114, 0.08), transparent 50%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1180px; margin: 0 auto;
+    display: grid; grid-template-columns: 220px 1fr; gap: 56px; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .hero-photo {
+    width: 220px; height: 220px; border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--gold);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+    background: var(--navy-3);
+  }
+  .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .hero-eyebrow {
+    font-family: var(--sans);
+    font-size: 12px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 16px; font-weight: 500;
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(40px, 6vw, 64px); font-weight: 600;
+    line-height: 1.08; letter-spacing: -0.5px; margin-bottom: 16px;
+  }
+  .hero-sub {
+    font-family: var(--serif); font-size: clamp(20px, 2.4vw, 26px);
+    color: rgba(255, 255, 255, 0.82); font-style: italic;
+    margin-bottom: 28px;
+  }
+  .hero-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+  .hero-tag {
+    font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 6px 14px; border: 1px solid rgba(197, 165, 114, 0.5);
+    color: rgba(255, 255, 255, 0.85); border-radius: 2px;
+    background: rgba(197, 165, 114, 0.08);
+  }
+  .hero-meta {
+    display: flex; flex-wrap: wrap; gap: 28px;
+    color: rgba(255, 255, 255, 0.72); font-size: 14px;
+  }
+  .hero-meta-item { display: flex; align-items: center; gap: 8px; }
+  .hero-meta-item svg { width: 16px; height: 16px; opacity: 0.7; }
+  @media (max-width: 760px) {
+    .hero { padding: 110px 22px 70px; }
+    .hero-inner { grid-template-columns: 1fr; gap: 28px; text-align: center; }
+    .hero-photo { width: 160px; height: 160px; margin: 0 auto; }
+    .hero-tags { justify-content: center; }
+    .hero-meta { justify-content: center; }
+  }
+
+  /* === SECTION === */
+  section { padding: 88px 32px; }
+  .container { max-width: 1180px; margin: 0 auto; }
+  .eyebrow {
+    font-size: 12px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); font-weight: 600; margin-bottom: 14px;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-size: clamp(34px, 4.5vw, 48px); font-weight: 600;
+    line-height: 1.15; letter-spacing: -0.3px; color: var(--navy);
+    margin-bottom: 14px;
+  }
+  .lead {
+    font-family: var(--serif); font-size: 22px; font-style: italic;
+    color: var(--ink-2); max-width: 760px; margin-bottom: 48px;
+  }
+  @media (max-width: 760px) {
+    section { padding: 64px 22px; }
+    .lead { font-size: 18px; margin-bottom: 32px; }
+  }
+
+  /* === STATS === */
+  .stats {
+    background: linear-gradient(180deg, var(--cream) 0%, var(--paper) 100%);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px;
+  }
+  .stat { text-align: center; padding: 12px; }
+  .stat-num {
+    font-family: var(--serif); font-weight: 600;
+    font-size: clamp(36px, 5vw, 52px); color: var(--navy);
+    line-height: 1; margin-bottom: 10px;
+  }
+  .stat-label {
+    font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--ink-2); font-weight: 500;
+  }
+  @media (max-width: 760px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  }
+
+  /* === ABOUT === */
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  }
+  .about-text p { margin-bottom: 18px; font-size: 16.5px; color: var(--ink-2); }
+  .about-text p:first-child::first-letter {
+    font-family: var(--serif); font-size: 60px; float: left;
+    line-height: 0.85; margin: 4px 10px -2px 0; color: var(--navy); font-weight: 600;
+  }
+  .about-card {
+    background: var(--navy); color: #fff;
+    padding: 36px; border-radius: 4px; position: relative; overflow: hidden;
+  }
+  .about-card::before {
+    content: ''; position: absolute; top: -50%; right: -50%;
+    width: 200%; height: 200%;
+    background: radial-gradient(circle, rgba(197, 165, 114, 0.18), transparent 40%);
+  }
+  .about-card-inner { position: relative; z-index: 1; }
+  .about-card h3 {
+    font-family: var(--serif); font-size: 26px; font-weight: 600;
+    margin-bottom: 24px; color: var(--gold);
+  }
+  .fact-row {
+    display: flex; gap: 12px; padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 14.5px;
+  }
+  .fact-row:last-child { border-bottom: none; }
+  .fact-label {
+    flex-shrink: 0; width: 110px;
+    font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: rgba(197, 165, 114, 0.9); padding-top: 3px;
+  }
+  .fact-value { flex: 1; color: rgba(255, 255, 255, 0.92); }
+  @media (max-width: 860px) {
+    .about-grid { grid-template-columns: 1fr; gap: 36px; }
+  }
+
+  /* === TIMELINE === */
+  .timeline { position: relative; padding-left: 40px; max-width: 880px; }
+  .timeline::before {
+    content: ''; position: absolute; left: 12px; top: 8px; bottom: 8px;
+    width: 2px; background: linear-gradient(180deg, var(--gold), transparent);
+  }
+  .tl-item {
+    position: relative; padding: 0 0 36px 28px; cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .tl-item:hover { transform: translateX(4px); }
+  .tl-item::before {
+    content: ''; position: absolute; left: -34px; top: 8px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--gold); border: 3px solid var(--paper);
+    box-shadow: 0 0 0 2px var(--navy);
+  }
+  .tl-year {
+    font-family: var(--serif); font-size: 18px; font-weight: 600;
+    color: var(--gold); margin-bottom: 4px;
+  }
+  .tl-role {
+    font-family: var(--serif); font-size: 24px; font-weight: 600;
+    color: var(--navy); margin-bottom: 4px;
+  }
+  .tl-company {
+    font-size: 14px; color: var(--ink-2); margin-bottom: 10px;
+    letter-spacing: 0.5px;
+  }
+  .tl-detail {
+    font-size: 15px; color: var(--ink-2); max-width: 640px;
+  }
+
+  /* === PORTFOLIO === */
+  .portfolio { background: var(--cream); }
+  .pf-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .pf-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 4px;
+    padding: 24px; transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer; position: relative; overflow: hidden;
+  }
+  .pf-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: var(--gold); transform: scaleX(0); transform-origin: left;
+    transition: transform 0.3s;
+  }
+  .pf-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(10, 31, 74, 0.12);
+  }
+  .pf-card:hover::before { transform: scaleX(1); }
+  .pf-name {
+    font-family: var(--serif); font-size: 22px; font-weight: 600;
+    color: var(--navy); margin-bottom: 6px;
+  }
+  .pf-tag {
+    font-size: 10.5px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--gold-2); font-weight: 600; margin-bottom: 14px;
+  }
+  .pf-desc { font-size: 14px; color: var(--ink-2); margin-bottom: 14px; line-height: 1.55; }
+  .pf-coinv {
+    font-size: 11.5px; color: rgba(24, 24, 24, 0.65);
+    padding-top: 12px; border-top: 1px solid var(--line);
+  }
+  .pf-coinv strong { color: var(--ink); font-weight: 600; }
+
+  /* === THESIS === */
+  .thesis-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .thesis-card {
+    padding: 28px 24px; border: 1px solid var(--line); border-radius: 4px;
+    background: #fff; transition: all 0.25s;
+  }
+  .thesis-card:hover {
+    border-color: var(--gold); transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(197, 165, 114, 0.18);
+  }
+  .thesis-icon {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--navy), var(--navy-3));
+    display: grid; place-items: center; margin-bottom: 18px;
+    color: var(--gold); font-family: var(--serif); font-size: 22px; font-weight: 700;
+  }
+  .thesis-card h4 {
+    font-family: var(--serif); font-size: 22px; font-weight: 600;
+    color: var(--navy); margin-bottom: 8px;
+  }
+  .thesis-card p { font-size: 14px; color: var(--ink-2); }
+
+  /* === FIRM === */
+  .firm {
+    background: var(--navy); color: #fff;
+    position: relative; overflow: hidden;
+  }
+  .firm::before {
+    content: ''; position: absolute; inset: 0;
+    background:
+      radial-gradient(1000px circle at 10% 10%, rgba(197, 165, 114, 0.1), transparent 50%),
+      radial-gradient(800px circle at 90% 90%, rgba(197, 165, 114, 0.06), transparent 50%);
+  }
+  .firm .eyebrow { color: var(--gold); }
+  .firm h2 { color: #fff; }
+  .firm .lead { color: rgba(255, 255, 255, 0.82); }
+  .firm-body { position: relative; z-index: 1; }
+  .firm-grid {
+    display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: start;
+  }
+  .firm-text p { color: rgba(255, 255, 255, 0.85); margin-bottom: 18px; font-size: 16px; }
+  .firm-pillars {
+    background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(197, 165, 114, 0.2);
+    padding: 28px; border-radius: 4px;
+  }
+  .pillar { padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+  .pillar:last-child { border-bottom: none; }
+  .pillar h5 {
+    font-family: var(--serif); font-size: 19px; font-weight: 600;
+    color: var(--gold); margin-bottom: 4px;
+  }
+  .pillar p { font-size: 13.5px; color: rgba(255, 255, 255, 0.78); margin: 0; }
+  @media (max-width: 860px) {
+    .firm-grid { grid-template-columns: 1fr; gap: 32px; }
+  }
+
+  /* === SIGNALS === */
+  .signals { background: var(--cream); }
+  .signal-list { display: grid; gap: 14px; max-width: 880px; }
+  .signal {
+    display: flex; gap: 18px; padding: 22px 24px;
+    background: #fff; border: 1px solid var(--line); border-radius: 4px;
+    transition: all 0.2s;
+  }
+  .signal:hover { border-color: var(--gold); box-shadow: 0 6px 18px rgba(10, 31, 74, 0.06); }
+  .signal-num {
+    flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%;
+    background: var(--navy); color: var(--gold);
+    display: grid; place-items: center; font-family: var(--serif);
+    font-size: 18px; font-weight: 600;
+  }
+  .signal-text { flex: 1; font-size: 15.5px; color: var(--ink-2); }
+  .signal-text strong { color: var(--navy); font-weight: 600; }
+
+  /* === LANGUAGES === */
+  .langs { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+  .lang-chip {
+    padding: 10px 22px; border: 1px solid var(--gold);
+    border-radius: 2px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase;
+    color: var(--navy); background: rgba(197, 165, 114, 0.06); font-weight: 500;
+  }
+
+  /* === FOOTER === */
+  footer {
+    background: var(--navy-2); color: rgba(255, 255, 255, 0.7);
+    padding: 60px 32px 32px;
+  }
+  .footer-grid {
+    max-width: 1180px; margin: 0 auto;
+    display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 36px;
+  }
+  .footer-logo {
+    font-family: var(--serif); font-size: 28px; font-weight: 600;
+    color: #fff; margin-bottom: 12px;
+  }
+  .footer-logo span { color: var(--gold); }
+  .footer h6 {
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 16px;
+  }
+  .footer a {
+    display: block; color: rgba(255, 255, 255, 0.7); text-decoration: none;
+    font-size: 14px; padding: 4px 0; transition: color 0.2s;
+  }
+  .footer a:hover { color: var(--gold); }
+  .footer-bottom {
+    max-width: 1180px; margin: 0 auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 24px; display: flex; justify-content: space-between; flex-wrap: wrap;
+    gap: 16px; font-size: 12px; color: rgba(255, 255, 255, 0.5);
+  }
+  @media (max-width: 760px) {
+    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  }
+
+  /* Animations on scroll */
+  .reveal {
+    opacity: 0; transform: translateY(20px);
+    transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+
+  .print-only { display: none; }
+  @media print {
+    .nav, footer { display: none; }
+    body { background: #fff; }
+    section { padding: 30px 20px; page-break-inside: avoid; }
+    .hero { padding: 40px 20px; background: var(--navy) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Cem <span>Kalay</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#career">Career</a>
+      <a href="#investments">Investments</a>
+      <a href="#firm">Klaris</a>
+      <a href="https://www.linkedin.com/in/cemkalay/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-photo">
+      <img src="cem_headshot.jpg" alt="Cem Kalay portrait" />
+    </div>
+    <div>
+      <div class="hero-eyebrow">Founding Partner · Klaris Capital</div>
+      <h1>Cem Kalay</h1>
+      <p class="hero-sub">Growth-stage capital and strategic advisory for category-defining companies in AI, deep tech, and frontier industries.</p>
+      <div class="hero-tags">
+        <span class="hero-tag">Series A → Pre-IPO</span>
+        <span class="hero-tag">$1–10M Initial Checks</span>
+        <span class="hero-tag">Family-Office Backed</span>
+        <span class="hero-tag">Cross-Border</span>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Miami, Florida
+        </div>
+        <div class="hero-meta-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm-7 9.18v4L12 20l7-3.82v-4L12 16l-7-3.82z"/></svg>
+          LSE · Babson College
+        </div>
+        <div class="hero-meta-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22C6.49 22 2 17.51 2 12S6.49 2 12 2s10 4.49 10 10-4.49 10-10 10zm-1-17.93C7.05 4.56 4 8.07 4 12s3.05 7.44 7 7.93V4.07zm2 0v15.86c3.95-.49 7-4 7-7.93s-3.05-7.44-7-7.93z"/></svg>
+          EN · TR · DE
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="stats reveal">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-num">8+</div><div class="stat-label">Sectors of Focus</div></div>
+      <div class="stat"><div class="stat-num">100+</div><div class="stat-label">Years Family-Office History</div></div>
+      <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Countries of Operation</div></div>
+      <div class="stat"><div class="stat-num">3.5K+</div><div class="stat-label">Workforce, Anchor Group</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <div class="container">
+    <div class="eyebrow">About</div>
+    <h2>An operator's perspective on patient capital.</h2>
+    <p class="lead">Cem Kalay co-founded Klaris Capital to back exceptional founders building n-of-1 companies. His path runs from strategy at BCG through private equity at Franklin Templeton to growth equity inside a single-family office, before stepping out to build Klaris alongside Sid Kapur and Enes Karakullukcu.</p>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Cem is a Founding Partner at Klaris Capital, a New York-based merchant bank backed by a multi-generational family office. He focuses on principal investing, M&A, and capital-raising advisory for technology founders from Series A through pre-IPO.</p>
+
+        <p>Before Klaris, Cem ran growth equity for a single family office, where he co-invested alongside Kleiner Perkins, Founders Fund, M12, Intel Capital, and Tiger Global into companies spanning AI compute, fintech, and workplace automation. He started his career at the Boston Consulting Group on corporate strategy and value creation, then moved to Franklin Templeton's private equity practice, leading control investments across e-commerce, mobility, logistics, and financial services.</p>
+
+        <p>Klaris's edge is the anchor: a family office with over a century of operating history, 3,500 people, and active businesses across 20+ countries. That gives Cem and the partnership patient capital and cross-border relationships, with particular depth across the Middle East and Turkey.</p>
+
+        <div class="langs">
+          <span class="lang-chip">English</span>
+          <span class="lang-chip">Türkçe</span>
+          <span class="lang-chip">Deutsch</span>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="about-card-inner">
+          <h3>At a glance</h3>
+          <div class="fact-row"><div class="fact-label">Role</div><div class="fact-value">Founding Partner, Klaris Capital</div></div>
+          <div class="fact-row"><div class="fact-label">Based</div><div class="fact-value">Miami, FL (HQ: 200 Vesey Street, NYC)</div></div>
+          <div class="fact-row"><div class="fact-label">Focus</div><div class="fact-value">AI, Physical AI, Deep Tech, Defense, Space, Fintech, Roll-Ups, Consumer</div></div>
+          <div class="fact-row"><div class="fact-label">Stage</div><div class="fact-value">Series A through pre-IPO</div></div>
+          <div class="fact-row"><div class="fact-label">Check</div><div class="fact-value">$1M to $10M initial, room for follow-on</div></div>
+          <div class="fact-row"><div class="fact-label">Capital</div><div class="fact-value">Patient, family-office anchored, no fund-clock</div></div>
+          <div class="fact-row"><div class="fact-label">Licensing</div><div class="fact-value">Registered Rep, Finalis Securities LLC (FINRA / SIPC)</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="career" class="reveal" style="background: linear-gradient(180deg, var(--paper), var(--cream));">
+  <div class="container">
+    <div class="eyebrow">Career</div>
+    <h2>A path from strategy to ownership.</h2>
+    <p class="lead">Cem's career compounds three lenses on building companies: how operators think, how private equity diligences, and how family-office capital holds for decades.</p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-year">2026 — Present</div>
+        <div class="tl-role">Founding Partner</div>
+        <div class="tl-company">Klaris Capital · New York / Miami</div>
+        <div class="tl-detail">Co-founded the merchant bank with Sid Kapur and Enes Karakullukcu. Leads new business origination, principal investments, and strategic capital deployment for founders, boards, and institutional investors.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">Earlier</div>
+        <div class="tl-role">Growth Equity, Single Family Office</div>
+        <div class="tl-company">European multi-generational family office</div>
+        <div class="tl-detail">Sourced, diligenced, and led direct investments alongside top-tier VCs. Co-invested into Settle, D-Matrix, GrubMarket, Neo Financial, Rain, GoTenna, Syntiant, and Capacity.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">Franklin Templeton</div>
+        <div class="tl-role">Private Equity Professional</div>
+        <div class="tl-company">Control investments in tech-enabled services</div>
+        <div class="tl-detail">Worked on control-equity transactions across e-commerce, mobility, logistics, and financial services. PE underwriting discipline and value-creation focus from one of the largest asset managers in the world.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">Boston Consulting Group</div>
+        <div class="tl-role">Strategy Consultant</div>
+        <div class="tl-company">Corporate strategy and value creation</div>
+        <div class="tl-detail">Advised Fortune 500 leadership teams on growth strategy, operational improvement, and capital deployment. BCG's "operator" lens, applied later to investment underwriting.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">Education</div>
+        <div class="tl-role">BSc Finance</div>
+        <div class="tl-company">London School of Economics · Babson College</div>
+        <div class="tl-detail">Combined LSE's rigor in economics with Babson's entrepreneurship-first program. Trilingual graduate (English, Turkish, German), bridging Western capital and Middle East / Turkey founder networks.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="investments" class="portfolio reveal">
+  <div class="container">
+    <div class="eyebrow">Track Record</div>
+    <h2>Investments and co-investments.</h2>
+    <p class="lead">Direct exposure to AI compute, vertical AI, fintech infrastructure, and decentralized hardware, in syndicates with the funds that defined the cycle.</p>
+
+    <div class="pf-grid">
+      <div class="pf-card">
+        <div class="pf-name">Replit</div>
+        <div class="pf-tag">AI · Developer Platform</div>
+        <div class="pf-desc">AI-native coding and agent platform. Klaris Capital's principal investment.</div>
+        <div class="pf-coinv"><strong>Klaris Capital lead investment, 2026.</strong></div>
+      </div>
+      <div class="pf-card">
+        <div class="pf-name">D-Matrix</div>
+        <div class="pf-tag">Deep Tech · AI Compute</div>
+        <div class="pf-desc">Digital in-memory compute for generative AI inference at datacenter scale.</div>
+        <div class="pf-coinv">Co-invested alongside <strong>M12, Playground Global, Samsung</strong>.</div>
+      </div>
+      <div class="pf-card">
+        <div class="pf-name">Syntiant</div>
+        <div class="pf-tag">Deep Tech · AI Silicon</div>
+        <div class="pf-desc">Always-on edge AI processors and audio intelligence for consumer and industrial devices.</div>
+        <div class="pf-coinv">Co-invested alongside <strong>M12, Intel Capital</strong>.</div>
+      </div>
+      <div class="pf-card">
+        <div class="pf-name">Capacity</div>
+        <div class="pf-tag">AI · Workplace Automation</div>
+        <div class="pf-desc">Enterprise AI for knowledge automation and intelligent workflow orchestration.</div>
+        <div class="pf-coinv">Co-invested alongside <strong>Cultivation Capital, Foothill Ventures</strong>.</div>
+      </div>
+      <div class="pf-card">
+        <div class="pf-name">Settle</div>
+        <div class="pf-tag">Fintech · B2B</div>
+        <div class="pf-desc">Cash-flow and invoice management for product-led SMBs.</div>
+        <div class="pf-coinv">Co-invested alongside <strong>Kleiner Perkins, Founders Fund</strong>.</div>
+      </div>
+      <div class="pf-card">
+        <div class="pf-name">Neo Financial</div>
+        <div class="pf-tag">Fintech · Digital Banking</div>
+        <div class="pf-desc">Canadian challenger bank rebuilding consumer financial services.</div>
+        <div class="pf-coinv">Co-invested alongside <strong>Valar Ventures, Tencent</strong>.</div>
+      </div>
+      <div class="pf-card">
+        <div class="pf-name">Rain</div>
+        <div class="pf-tag">Fintech · Infrastructure</div>
+        <div class="pf-desc">Earned wage access and financial infrastructure for the modern workforce.</div>
+        <div class="pf-coinv">Co-invested alongside <strong>QED Investors, Tribe Capital, Lightspeed</strong>.</div>
+      </div>
+      <div class="pf-card">
+        <div class="pf-name">GrubMarket</div>
+        <div class="pf-tag">Fintech · Vertical SaaS</div>
+        <div class="pf-desc">B2B food technology marketplace and supply-chain software.</div>
+        <div class="pf-coinv">Co-invested alongside <strong>BlackRock, Battery, Tiger Global</strong>.</div>
+      </div>
+      <div class="pf-card">
+        <div class="pf-name">GoTenna</div>
+        <div class="pf-tag">Deep Tech · Communications</div>
+        <div class="pf-desc">Decentralized mesh-networking hardware for off-grid and defense use cases.</div>
+        <div class="pf-coinv">Co-invested alongside <strong>Founders Fund, Union Square Ventures</strong>.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="firm" class="firm reveal">
+  <div class="container firm-body">
+    <div class="eyebrow">The Firm</div>
+    <h2>Klaris Capital. Built on permanence.</h2>
+    <p class="lead">A merchant bank backed by a multi-generational family office. Free from fund-driven timelines or exit pressure. Three capabilities working in concert.</p>
+
+    <div class="firm-grid">
+      <div class="firm-text">
+        <p>Klaris Capital partners with boards, founders, investors, and management teams on their most important strategic decisions, from M&A and primary investments to global capital raising.</p>
+        <p>The foundation is a family office with over a century of operational experience, active businesses across 20+ countries, and a workforce of more than 3,500 people. That delivers patient capital, cross-border relationships, and a time horizon measured in decades, not quarters.</p>
+        <p>Klaris invests as operators, not just allocators. The advisory practice stays on cap tables and supports founders well beyond the initial check. International presence opens commercial partnerships globally, with particular depth across the Middle East and Turkey.</p>
+        <p style="font-style: italic; color: rgba(255,255,255,0.7);">Founding team: Sid Kapur (Managing Partner, ex-Lazard, PJT Partners, STG, BofA), Cem Kalay (Founding Partner, ex-BCG, Franklin Templeton), Enes Karakullukcu (Founding Partner, ex-Investcorp, Unlu & Co).</p>
+      </div>
+      <div class="firm-pillars">
+        <div class="pillar">
+          <h5>01 · Principal Investing</h5>
+          <p>Series A through pre-IPO. $1–10M initial check. Primary and secondary. AI, Physical AI, Deep Tech, Defense, Space, Fintech, Roll-Ups, Consumer.</p>
+        </div>
+        <div class="pillar">
+          <h5>02 · M&A Advisory</h5>
+          <p>Sell-side, buy-side, strategic combinations, cross-border carve-outs, founder-led outcomes, sponsor exits.</p>
+        </div>
+        <div class="pillar">
+          <h5>03 · Capital Raising</h5>
+          <p>Series A to pre-IPO private placements. Direct access to family offices, sovereign wealth, endowments, pension funds, PE, private credit, and crossover investors.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="signals reveal">
+  <div class="container">
+    <div class="eyebrow">Investment Signals</div>
+    <h2>How Cem reads opportunity.</h2>
+    <p class="lead">Reading public disclosures, portfolio composition, and firm materials, six themes recur in Cem's investment behavior.</p>
+
+    <div class="signal-list">
+      <div class="signal"><div class="signal-num">1</div><div class="signal-text"><strong>AI-native applications that disrupt high-value workflows</strong> in slow-moving industries. The Capacity investment shows comfort with enterprise AI workplace automation.</div></div>
+      <div class="signal"><div class="signal-num">2</div><div class="signal-text"><strong>Foundational AI compute and silicon.</strong> D-Matrix and Syntiant exposure indicates conviction in inference economics and edge intelligence, not just application-layer plays.</div></div>
+      <div class="signal"><div class="signal-num">3</div><div class="signal-text"><strong>Fintech infrastructure</strong> across consumer banking (Neo), B2B cash flow (Settle), wage access (Rain), and vertical SaaS (GrubMarket). Recurring software inside regulated rails.</div></div>
+      <div class="signal"><div class="signal-num">4</div><div class="signal-text"><strong>Frontier categories</strong> with cross-border tailwinds: defense, space, deep tech. Klaris explicitly lists these as priority sectors.</div></div>
+      <div class="signal"><div class="signal-num">5</div><div class="signal-text"><strong>Co-investment alongside top-tier funds.</strong> Kleiner Perkins, Founders Fund, M12, Intel Capital, Tiger Global, USV. Pattern suggests preference for syndicates with proven sourcing engines.</div></div>
+      <div class="signal"><div class="signal-num">6</div><div class="signal-text"><strong>Patient hold posture.</strong> No fund-clock pressure means Klaris is positioned to hold through cycles and re-up beyond the typical 7-year venture window.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">Klaris <span>Capital</span></div>
+      <p style="font-size: 14px; max-width: 380px;">An independent merchant bank investing and advising in the technology and services ecosystem, backed by a multi-generational family office.</p>
+      <p style="font-size: 13px; margin-top: 16px; color: rgba(255,255,255,0.5);">200 Vesey Street, New York, NY 10281</p>
+    </div>
+    <div>
+      <h6>Connect</h6>
+      <a href="https://www.linkedin.com/in/cemkalay/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://klariscapital.com/" target="_blank" rel="noopener">klariscapital.com</a>
+      <a href="https://www.linkedin.com/company/klariscapital/" target="_blank" rel="noopener">Klaris on LinkedIn</a>
+      <a href="https://x.com/klariscapital" target="_blank" rel="noopener">Klaris on X</a>
+    </div>
+    <div>
+      <h6>Sources</h6>
+      <a href="https://klariscapital.com/" target="_blank" rel="noopener">Klaris Capital website</a>
+      <a href="https://pitchbook.com/profiles/investor/" target="_blank" rel="noopener">PitchBook profile</a>
+      <a href="https://files.brokercheck.finra.org" target="_blank" rel="noopener">FINRA BrokerCheck</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>Independent research dossier · Compiled June 2026.</div>
+    <div>Profile prepared for relationship development. Not affiliated with Klaris Capital LLC.</div>
+  </div>
+</footer>
+
+<script>
+  // Intersection observer for reveal animations
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Smooth nav active state on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY + 100;
+    sections.forEach(s => {
+      const id = s.getAttribute('id');
+      const top = s.offsetTop;
+      const bot = top + s.offsetHeight;
+      navLinks.forEach(a => {
+        if (a.getAttribute('href') === '#' + id) {
+          a.style.color = (y >= top && y < bot) ? 'var(--gold)' : '';
+        }
+      });
+    });
+  });
+
+  // Hover-pop on portfolio cards (subtle tilt)
+  document.querySelectorAll('.pf-card').forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      card.style.transform = `translateY(-4px) rotateX(${-y * 2}deg) rotateY(${x * 2}deg)`;
+    });
+    card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+  });
+
+  // Timeline reveal one-by-one
+  const tlItems = document.querySelectorAll('.tl-item');
+  const tlIO = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        const idx = Array.from(tlItems).indexOf(e.target);
+        e.target.style.opacity = 0;
+        e.target.style.transform = 'translateX(-20px)';
+        e.target.style.transition = 'all 0.6s cubic-bezier(0.4,0,0.2,1)';
+        setTimeout(() => {
+          e.target.style.opacity = 1;
+          e.target.style.transform = 'translateX(0)';
+        }, idx * 120);
+        tlIO.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.2 });
+  tlItems.forEach(el => tlIO.observe(el));
+</script>
+</body>
+</html>
